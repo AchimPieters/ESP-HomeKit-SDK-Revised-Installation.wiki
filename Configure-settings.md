@@ -12,4 +12,3 @@ export HOMEKIT_DEBUG=1
 ```shell
 export FLASH_MODE=dout
 ```
-(see issue #80)
