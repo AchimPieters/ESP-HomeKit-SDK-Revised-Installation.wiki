@@ -1,9 +1,9 @@
 Here is build setup that I use. Note that you need Docker, python 3 and python `pip` tool installed.
 
 1. Create an empty directory and change into it.
-2. Download the file `esp-sdk-dockerfile`
+2. Download the file [`esp-sdk-dockerfile`](https://github.com/AchimPieters/ESP-HomeKit-SDK-Revised-Installation/releases/download/3.5.0/esp-sdk-dockerfile)
 
-3. Download the file `esp-rtos-dockerfile`
+3. Download the file [`esp-rtos-dockerfile`](https://github.com/AchimPieters/ESP-HomeKit-SDK-Revised-Installation/releases/download/3.5.0/esp-rtos-dockerfile)
 
 To find out what is the name of your USB device to put to ESPPORT environment variable, first do `ls /dev/tty.*` before you connect your ESP8266 to USB, then do same command after you have connected it to USB and notice which new device has appeared.
 
